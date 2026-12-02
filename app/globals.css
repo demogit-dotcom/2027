@@ -214,7 +214,7 @@ body {
   color: #f8f8fb;
   font-family: var(--font-inter), Arial, sans-serif;
   font-size: 18px;
-  font-weight: 300;
+  font-weight: 400;
   letter-spacing: 0.08em;
   line-height: 1;
   }
@@ -222,7 +222,7 @@ body {
 .wordmark-accent {
   color: var(--corporate-green);
   font-size: 18px;
-  font-weight: 300;
+  font-weight: 400;
   letter-spacing: 0.08em;
   }
 
