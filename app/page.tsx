@@ -32,7 +32,7 @@ export default function Home() {
               <h1 className="max-w-4xl text-4xl font-semibold leading-[1.08] tracking-tight md:text-6xl">
                 Powering Your World
               </h1>
-              <p className="mt-6 max-w-3xl text-justify text-base leading-7 text-white/85 md:text-lg">
+              <p className="mt-6 max-w-3xl text-justify text-base leading-[1.5] text-white/85 md:text-lg">
                 Delivering reliable electrical contracting solutions across Maharashtra since 2001, serving residential, commercial, industrial, government, and infrastructure sectors. With a strong focus on safety, quality workmanship, technical expertise, and timely project execution, we power projects with dependable electrical solutions built to last.
               </p>
               <p className="mt-3 text-2xl font-medium text-[#76aa3d]">
@@ -47,8 +47,8 @@ export default function Home() {
 
         <section className="bg-white px-5 py-16 md:px-10 md:py-24">
           <div className="mx-auto max-w-7xl">
-            <h2 className="section-title-green text-2xl !font-semibold md:text-3xl">A trusted local electrical team</h2>
-            <p className="mt-5 max-w-5xl text-justify text-[15px] leading-7 text-slate-600 md:text-base">
+            <h2 className="section-title-green text-2xl !font-semibold md:!text-4xl">A trusted local electrical team</h2>
+            <p className="mt-5 max-w-5xl text-justify text-[15px] leading-[1.5] text-slate-600 md:text-base">
               Since 2001, Omkar Electricals has delivered safe, reliable electrical solutions for homes, businesses and major infrastructure projects. Our experienced team brings practical expertise, clear communication and a commitment to quality to every job.
               <strong className="text-slate-900"> We put our clients first and offer dependable advice you can trust.</strong>
             </p>
