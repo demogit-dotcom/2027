@@ -32,7 +32,7 @@ export default function Home() {
               <h1 className="max-w-4xl text-4xl font-semibold leading-[1.08] tracking-tight md:text-6xl">
                 Powering Your World
               </h1>
-              <p className="mt-6 max-w-3xl text-justify text-base leading-7 text-white/85 md:text-lg">
+              <p className="mt-6 max-w-3xl text-justify text-base leading-[1.5] text-white/85 md:text-lg">
                 Delivering reliable electrical contracting solutions across Maharashtra since 2001, serving residential, commercial, industrial, government, and infrastructure sectors. With a strong focus on safety, quality workmanship, technical expertise, and timely project execution, we power projects with dependable electrical solutions built to last.
               </p>
               <p className="mt-3 text-2xl font-medium text-[#76aa3d]">
@@ -47,8 +47,8 @@ export default function Home() {
 
         <section className="bg-white px-5 py-16 md:px-10 md:py-24">
           <div className="mx-auto max-w-7xl">
-            <h2 className="section-title-green text-2xl !font-semibold md:text-3xl">A trusted local electrical team</h2>
-            <p className="mt-5 max-w-5xl text-justify text-[15px] leading-7 text-slate-600 md:text-base">
+            <h2 className="section-title-green text-2xl !font-semibold md:!text-4xl">A trusted local electrical team</h2>
+            <p className="mt-5 max-w-5xl text-justify text-[15px] leading-[1.5] text-slate-600 md:text-base">
               Since 2001, Omkar Electricals has delivered safe, reliable electrical solutions for homes, businesses and major infrastructure projects. Our experienced team brings practical expertise, clear communication and a commitment to quality to every job.
               <strong className="text-slate-900"> We put our clients first and offer dependable advice you can trust.</strong>
             </p>
@@ -62,7 +62,7 @@ export default function Home() {
                 <img src={service.image} alt="" className="aspect-[1.28] w-full object-cover" />
                 <div className="p-6">
                   <h3 className={`text-xl !font-medium leading-7 text-slate-950 ${service.title === 'Inspection & Compliance' ? 'text-left' : ''}`}>{service.title}</h3>
-                  <p className={`mt-4 text-base leading-7 text-slate-600 ${service.title === 'Inspection & Compliance' ? 'text-left' : ''}`}>{service.description}</p>
+                  <p className={`mt-4 text-base leading-[1.5] text-slate-600 ${service.title === 'Inspection & Compliance' ? 'text-left' : ''}`}>{service.description}</p>
                 </div>
               </article>
             ))}
@@ -106,8 +106,8 @@ export default function Home() {
               alt="Electrical work collage forming the words We Care, featuring technicians, electrical panels, a transformer, and data cabling."
               className="h-auto w-full rounded-md object-contain"
             />
-            <p className="mx-auto mt-8 max-w-4xl text-center text-base leading-7 text-slate-700 md:mt-10 md:text-lg md:leading-8">
-              Delivering safe, efficient, and future ready electrical solutions for industrial, commercial, government, institutional and residential projects.
+            <p className="mx-auto mt-8 max-w-4xl text-center text-base leading-[1.5] text-slate-700 md:mt-10">
+              We care about keeping your homes and businesses safe with reliable electrical solutions across Kolhapur, Maharashtra. From routine electrical services to complex commercial projects, we prioritize safety, quality, and dependable service. Your trust and satisfaction are always our priority.
             </p>
           </div>
         </section>
