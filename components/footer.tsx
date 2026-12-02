@@ -34,8 +34,6 @@ export function Footer() {
             <li><Link href="/services">All services</Link></li>
             <li><Link href="/contact">Request a quote</Link></li>
           </ul>
-          <h2 className="footer-heading mt-8">Licensed electrical contractors</h2>
-          <p className="mt-4 text-sm text-slate-300">Serving Maharashtra since 2001</p>
         </div>
 
         <div>
