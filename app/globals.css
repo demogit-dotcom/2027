@@ -197,19 +197,6 @@ body {
   color: white;
 }
 
-.corporate-header::after {
-  position: absolute;
-  z-index: 0;
-  right: -5%;
-  bottom: -30px;
-  left: -5%;
-  height: 54px;
-  border-radius: 0 0 50% 50% / 0 0 65% 65%;
-  background: var(--corporate-navy);
-  content: '';
-  pointer-events: none;
-}
-
 .wordmark-main {
   color: #f8f8fb;
   font-family: var(--font-inter), Arial, sans-serif;

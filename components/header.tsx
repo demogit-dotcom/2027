@@ -9,6 +9,7 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About Us' },
   { href: '/services', label: 'Services' },
+  { href: '/area-of-work', label: 'Area of Work' },
   { href: '/careers', label: 'Careers' },
 ]
 
@@ -80,7 +81,7 @@ export function Header() {
       {isOpen && (
         <div className="absolute inset-x-0 top-full z-40 border-t border-white/10 bg-[#171727] px-5 py-5 shadow-xl lg:hidden">
           <div className="mx-auto flex max-w-7xl flex-col items-stretch gap-1">
-            {[...navLinks, { href: '/area-of-work', label: 'Area of Work' }].map((link) => link.label === 'Services' ? (
+            {navLinks.map((link) => link.label === 'Services' ? (
               <div key={link.href}>
                 <Link href={link.href} className="mobile-nav-link" onClick={() => setIsOpen(false)}>
                   Services
