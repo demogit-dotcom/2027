@@ -53,7 +53,7 @@ export default function About() {
       <main>
         <section className="hero-image-waiting min-h-[570px] md:min-h-[720px]">
           <div className="mx-auto flex min-h-[570px] max-w-7xl flex-col items-start px-5 pb-20 pt-20 text-white md:min-h-[720px] md:px-12 md:pb-28 md:pt-28">
-            <h1 className="max-w-3xl text-3xl font-semibold leading-tight md:text-[42px]">Locally owned, built on trust & experience</h1>
+            <h1 className="max-w-3xl text-4xl !font-medium leading-tight md:text-[44px]">Experience and dedication, on every project</h1>
             <p className="mt-6 max-w-5xl text-justify text-base leading-7 text-white/90 md:text-lg">
               Omkar Electricals is a Government-Licensed Electrical Contractor providing reliable and professional electrical solutions across Maharashtra. With over two decades of experience, we specialize in electrical installation, wiring, cable laying, maintenance, testing, commissioning, and turnkey electrical projects for residential, commercial, industrial, institutional, and government sectors. Our experienced team combines technical expertise, quality workmanship, and safety-focused practices to deliver dependable solutions tailored to every project&apos;s requirements.
             </p>
@@ -85,10 +85,10 @@ export default function About() {
 
         <section className="bg-[#333741] px-5 py-16 text-white md:px-10 md:py-20">
           <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-[0.8fr_1.2fr] md:items-center">
-            <h2 className="section-title-green text-3xl !font-medium">Talk to a local team you can trust</h2>
+            <h2 className="section-title-green text-3xl !font-medium">Work with our team</h2>
             <div>
               <p className="max-w-3xl text-sm leading-7 text-slate-200 md:text-base">We coordinate electrical services for homes and businesses across Maharashtra. Tell us about your project and we will help you plan the next step.</p>
-              <Link href="/contact" className="corporate-button corporate-button-green mt-6 inline-flex !font-medium !normal-case !text-base">Call us today</Link>
+              <Link href="/contact" className="corporate-button corporate-button-green mt-6 inline-flex !font-medium !text-base">Get in touch</Link>
             </div>
           </div>
         </section>
