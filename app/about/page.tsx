@@ -11,42 +11,36 @@ const highlights = [
   {
     title: 'Qualified electricians',
     text: 'Our licensed electrical contractors bring proven technical knowledge and careful workmanship to every job.',
-    image: '/electrical-panel-work.png',
     link: 'Residential services',
     href: '/services/residential-wiring',
   },
   {
     title: 'Reliable advice',
     text: 'We listen, explain your options clearly and help you make confident decisions about your electrical needs.',
-    image: '/electrician-hero.png',
     link: 'Contact our team',
     href: '/contact',
   },
   {
     title: 'Commercial solutions',
     text: 'From planned installations to ongoing maintenance, we support businesses and major project teams.',
-    image: '/electrical-inspection.png',
     link: 'Commercial work',
     href: '/services/commercial-installation',
   },
   {
     title: 'Specialist services',
     text: 'Our team works across electrical installation, inspection, maintenance and infrastructure projects.',
-    image: '/contractor-working.jpeg',
     link: 'View services',
     href: '/services',
   },
   {
     title: 'Responsive support',
     text: 'We coordinate projects with clear communication and a focus on keeping essential systems operating.',
-    image: '/circuit-breaker-install.png',
     link: 'Get in touch',
     href: '/contact',
   },
   {
     title: 'Safety focused',
     text: 'We take compliance and safe working practices seriously, from the first site visit to project handover.',
-    image: '/electrical-work.png',
     link: 'Our approach',
     href: '/services/safety-compliance',
   },
@@ -80,13 +74,10 @@ export default function About() {
         <section className="bg-[#f8f8f8] px-5 py-8 md:px-8 md:py-12">
           <div className="mx-auto grid max-w-7xl grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
             {highlights.map((item) => (
-              <article key={item.title} className="corporate-card grid grid-cols-1 overflow-hidden p-4 sm:grid-cols-[minmax(135px,0.9fr)_1.1fr] sm:p-5">
-                <img src={item.image} alt="" className="h-52 w-full rounded-md object-cover sm:h-full sm:min-h-44" />
-                <div className="px-0 py-5 sm:pl-5 sm:py-2">
-                  <h3 className="section-title-green text-lg !font-semibold leading-6">{item.title}</h3>
-                  <p className="mt-3 text-sm leading-6 text-slate-600">{item.text}</p>
-                  <Link href={item.href} className="mt-4 inline-block font-bold normal-case tracking-wide text-slate-800 underline decoration-[#8bc34a] underline-offset-4">{item.link}</Link>
-                </div>
+              <article key={item.title} className="corporate-card flex flex-col p-6">
+                <h3 className="section-title-green text-lg !font-semibold leading-6">{item.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-slate-600">{item.text}</p>
+                <Link href={item.href} className="mt-auto pt-4 font-bold normal-case tracking-wide text-slate-800 underline decoration-[#8bc34a] underline-offset-4">{item.link}</Link>
               </article>
             ))}
           </div>
