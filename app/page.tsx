@@ -25,14 +25,14 @@ export default function Home() {
     <>
       <Header />
       <main>
-        <section className="hero-image-waiting min-h-[650px] md:min-h-[750px]">
-          <div className="mx-auto flex min-h-[650px] max-w-7xl flex-col justify-start gap-8 px-5 pb-12 pt-20 text-white md:min-h-[750px] md:gap-12 md:px-12 md:pb-16 md:pt-24">
+        <section className="min-h-[650px] bg-white text-white md:min-h-[750px]">
+          <div className="mx-auto flex min-h-[650px] max-w-7xl flex-col justify-start gap-8 bg-white px-5 pb-12 pt-20 text-white md:min-h-[750px] md:gap-12 md:px-12 md:pb-0 md:pt-[50px]">
             <div className="max-w-5xl">
-              <p className="mb-5 text-sm font-semibold tracking-wide text-white/90 md:text-base">Trusted Since 2001</p>
-              <h1 className="max-w-4xl text-4xl font-semibold leading-[1.08] tracking-tight md:text-6xl">
+              <p className="mb-5 text-sm font-semibold tracking-wide text-slate-700 md:text-base">Trusted Since 2001</p>
+              <h1 className="max-w-4xl text-4xl !font-semibold leading-[1.08] tracking-tight text-slate-950 md:text-6xl">
                 Powering Your World
               </h1>
-              <p className="mt-6 max-w-3xl text-justify text-base leading-[1.5] text-white/85 md:text-lg">
+              <p className="mt-6 max-w-3xl text-justify text-base leading-[1.5] text-slate-700 md:text-lg">
                 Delivering reliable electrical contracting solutions across Maharashtra since 2001, serving residential, commercial, industrial, government, and infrastructure sectors. With a strong focus on safety, quality workmanship, technical expertise, and timely project execution, we power projects with dependable electrical solutions built to last.
               </p>
               <p className="mt-3 text-2xl font-medium text-[#76aa3d]">
@@ -45,7 +45,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="bg-white px-5 py-16 md:px-10 md:py-24">
+        <section className="bg-white px-5 py-16 md:px-10 md:pt-0 md:pb-24">
           <div className="mx-auto max-w-7xl">
             <h2 className="section-title-green text-2xl !font-semibold md:!text-4xl">A trusted local electrical team</h2>
             <p className="mt-5 max-w-5xl text-justify text-[15px] leading-[1.5] text-slate-600 md:text-base">
