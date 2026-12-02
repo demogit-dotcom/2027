@@ -261,6 +261,22 @@ body {
   color: white;
 }
 
+main > section:has(> .max-w-7xl) {
+  padding-inline: 0;
+}
+
+main > section > .max-w-7xl,
+main > section.max-w-7xl {
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 48rem) {
+  main > section > .max-w-7xl,
+  main > section.max-w-7xl {
+    padding-inline: 2rem;
+  }
+}
+
 .footer-brand {
   color: var(--corporate-green);
   font-size: 1.35rem;
