@@ -62,7 +62,7 @@ export default function Home() {
                 <img src={service.image} alt="" className="aspect-[1.28] w-full object-cover" />
                 <div className="p-6">
                   <h3 className={`text-xl !font-medium leading-7 text-slate-950 ${service.title === 'Inspection & Compliance' ? 'text-left' : ''}`}>{service.title}</h3>
-                  <p className={`mt-4 text-base leading-7 text-slate-600 ${service.title === 'Inspection & Compliance' ? 'text-left' : ''}`}>{service.description}</p>
+                  <p className={`mt-4 text-base leading-[1.5] text-slate-600 ${service.title === 'Inspection & Compliance' ? 'text-left' : ''}`}>{service.description}</p>
                 </div>
               </article>
             ))}
@@ -106,8 +106,8 @@ export default function Home() {
               alt="Electrical work collage forming the words We Care, featuring technicians, electrical panels, a transformer, and data cabling."
               className="h-auto w-full rounded-md object-contain"
             />
-            <p className="mx-auto mt-8 max-w-4xl text-center text-base leading-7 text-slate-700 md:mt-10 md:text-lg md:leading-8">
-              Delivering safe, efficient, and future ready electrical solutions for industrial, commercial, government, institutional and residential projects.
+            <p className="mx-auto mt-8 max-w-4xl text-center text-base leading-[1.5] text-slate-700 md:mt-10">
+              We care about keeping your homes and businesses safe with reliable electrical solutions across Kolhapur, Maharashtra. From routine electrical services to complex commercial projects, we prioritize safety, quality, and dependable service. Your trust and satisfaction are always our priority.
             </p>
           </div>
         </section>
