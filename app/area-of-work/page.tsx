@@ -1,8 +1,12 @@
-'use client'
-
+import Link from 'next/link'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { SuccessPieChart } from '@/components/success-pie-chart'
+
+export const metadata = {
+  title: 'Areas of Work | Omkar Electricals',
+  description: 'Discover the sectors served by Omkar Electricals, from institutions and banks to developers and government projects across Maharashtra.',
+}
 
 export default function AreaOfWork() {
   const sectors = [
@@ -89,111 +93,92 @@ export default function AreaOfWork() {
   ]
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="overflow-x-clip">
       <Header />
       <main>
         {/* Hero Section */}
-        <section className="py-12 px-4" style={{ backgroundColor: 'rgb(18, 79, 198)' }}>
-          <div className="max-w-7xl mx-auto">
-            <h1 className="text-3xl md:text-4xl font-semibold mb-6" style={{ color: 'rgb(255, 255, 255)', fontFamily: '"Manrope", sans-serif' }}>
-              Area of <span style={{ color: 'rgb(255, 255, 255)' }}>Work</span>
-            </h1>
-            <p className="max-w-8xl font-geist" style={{ color: 'rgb(255, 255, 255)', fontSize: '16px' }}>
-              Our expertise spans across a wide range of sectors, where we have successfully completed numerous electrical projects for industrial facilities, banking institutions, commercial buildings, residential developments, hospitals, educational institutions, hospitality establishments, and real estate projects. We are committed to delivering safe, reliable, and high-quality electrical solutions that meet the highest industry standards.
-            </p>
+        <section className="service-detail-hero" style={{ backgroundImage: 'linear-gradient(90deg, rgb(18 19 35 / 85%), rgb(18 19 35 / 45%)), url("/contractor-working.jpeg")' }}>
+          <div className="mx-auto flex min-h-[310px] max-w-7xl flex-col items-start justify-center px-5 py-14 text-white md:px-10">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-white/80">Omkar Electricals · Maharashtra</p>
+            <h1 className="max-w-4xl text-3xl font-medium leading-tight md:text-[44px]">Electrical expertise across every sector</h1>
+            <p className="mt-4 max-w-3xl text-base leading-7 text-white/90 md:text-lg">From institutions and banks to developments and public infrastructure, we deliver dependable electrical solutions built around every project.</p>
+            <Link href="/contact" className="service-green-button mt-6 !text-base !font-medium">Get in touch</Link>
           </div>
         </section>
 
         {/* Sectors Section */}
-        <section className="py-16 md:py-24 px-4" style={{ paddingBottom: '0px' }}>
-          <div className="max-w-7xl mx-auto">
-            {sectors.map((sector) => (
-              <div key={sector.name} className="mb-16 md:mb-24">
-                <h2 className="font-medium text-foreground mb-4 font-geist" style={{ fontSize: '34px' }}>
-                  {sector.name}
-                </h2>
-                <p className="text-gray-700 mb-12 max-w-7xl font-geist" style={{ fontSize: '16px' }}>
-                  {sector.description}
-                </p>
-
-                {/* Logos Display */}
-                <div className="flex flex-wrap items-center justify-center gap-12 md:gap-16">
-                  {sector.logos.map((logo) => (
-                    <div
-                      key={logo.name}
-                      className="group transition-all duration-300 hover:scale-110"
-                    >
-                      <img
-                        src={logo.url}
-                        alt={logo.name}
-                        className="h-auto max-h-32 object-contain transition-transform duration-300 group-hover:scale-105"
-                      />
-                    </div>
-                  ))}
-                </div>
+        <section className="bg-white px-5 py-14 md:px-10 md:py-20">
+          <div className="mx-auto max-w-7xl">
+            <div className="grid gap-5 md:grid-cols-[0.8fr_1.2fr] md:gap-12">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Area of work</p>
+                <h2 className="mt-3 max-w-sm text-2xl font-semibold leading-tight text-[#76aa3d] md:text-3xl">Supporting the places where people live and work</h2>
               </div>
-            ))}
+              <p className="max-w-3xl text-[15px] leading-7 text-slate-600 md:text-base">Our experience spans industrial facilities, commercial buildings, residential developments, hospitals, educational institutions and more. Across every sector, we focus on safe, reliable workmanship and electrical systems made to last.</p>
+            </div>
+
+            <div className="mt-14 border-t border-slate-200">
+              {sectors.map((sector, index) => (
+                <article key={sector.name} className="grid gap-7 border-b border-slate-200 py-10 md:grid-cols-[0.8fr_1.2fr] md:gap-12 md:py-14">
+                  <div>
+                    <p className="text-xs font-semibold tracking-[0.16em] text-slate-400">{String(index + 1).padStart(2, '0')} / 04</p>
+                    <h3 className="mt-3 text-xl font-semibold leading-7 text-[#76aa3d] md:text-2xl">{sector.name}</h3>
+                  </div>
+                  <div>
+                    <p className="max-w-3xl text-[15px] leading-7 text-slate-600 md:text-base">{sector.description}</p>
+                    <p className="mt-8 text-xs font-semibold uppercase tracking-[0.14em] text-slate-500">Organizations we have worked with</p>
+                    <div className="mt-4 flex flex-wrap items-center gap-3">
+                      {sector.logos.map((logo) => (
+                        <div key={logo.name} className="flex h-24 w-36 items-center justify-center border border-slate-200 bg-white p-4 sm:w-40">
+                          <img src={logo.url} alt={logo.name} className="max-h-full max-w-full object-contain" />
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
 
         {/* Success Pie Chart Section */}
-        <section className="py-12 md:py-16 px-4">
-          <div className="max-w-7xl mx-auto">
-            <h2 className="text-2xl font-medium text-foreground mb-12 text-center" style={{ fontFamily: '"Manrope", sans-serif' }}>
-              As of July 2026, <span className="text-accent">We Are Proudly Serving</span>
-            </h2>
+        <section className="bg-[#f8f8f8] px-5 py-14 md:px-10 md:py-20">
+          <div className="mx-auto max-w-7xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Our reach</p>
+            <h2 className="mt-3 text-2xl font-semibold text-[#76aa3d] md:text-3xl">Proudly serving diverse sectors</h2>
+            <p className="mt-3 text-sm leading-6 text-slate-600 md:text-base">A look at the organizations we serve, as of July 2026.</p>
             <SuccessPieChart />
           </div>
         </section>
 
         {/* Statistics Section */}
-        <section className="py-12 md:py-16 px-4" style={{ paddingTop: '34px' }}>
-          <div className="max-w-7xl mx-auto">
-            <div className="rounded-3xl px-6 md:px-10 py-8 md:py-10" style={{ backgroundColor: '#FFD957' }}>
-              <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12">
-                {/* Stat 1 */}
-                <div className="text-center">
-                  <h3 className="text-5xl md:text-6xl font-medium mb-2" style={{ color: '#1F2937', fontFamily: '"Manrope", sans-serif' }}>700+</h3>
-                  <p className="text-lg md:text-xl font-inter" style={{ color: '#1F2937' }}>Happy Clients</p>
+        <section className="bg-white px-5 py-14 md:px-10 md:py-20">
+          <div className="mx-auto max-w-7xl">
+            <h2 className="text-2xl font-semibold text-[#76aa3d] md:text-3xl">Experience you can count on</h2>
+            <div className="mt-8 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-slate-200 pt-8 md:grid-cols-4">
+              {[
+                { value: '700+', label: 'Happy clients' },
+                { value: '255+', label: 'Locations' },
+                { value: '970+', label: 'Projects' },
+                { value: '45+', label: 'Professionals' },
+              ].map((stat) => (
+                <div key={stat.label}>
+                  <p className="text-3xl font-medium text-slate-900 md:text-4xl">{stat.value}</p>
+                  <p className="mt-2 text-sm text-slate-600 md:text-base">{stat.label}</p>
                 </div>
-
-                {/* Stat 2 */}
-                <div className="text-center">
-                  <h3 className="text-5xl md:text-6xl font-medium mb-2" style={{ color: '#1F2937', fontFamily: '"Manrope", sans-serif' }}>255+</h3>
-                  <p className="text-lg md:text-xl font-inter" style={{ color: '#1F2937' }}>Locations</p>
-                </div>
-
-                {/* Stat 3 */}
-                <div className="text-center">
-                  <h3 className="text-5xl md:text-6xl font-medium mb-2" style={{ color: '#1F2937', fontFamily: '"Manrope", sans-serif' }}>970+</h3>
-                  <p className="text-lg md:text-xl font-inter" style={{ color: '#1F2937' }}>Projects</p>
-                </div>
-
-                {/* Stat 4 */}
-                <div className="text-center">
-                  <h3 className="text-5xl md:text-6xl font-medium mb-2" style={{ color: '#1F2937', fontFamily: '"Manrope", sans-serif' }}>45+</h3>
-                  <p className="text-lg md:text-xl font-inter" style={{ color: '#1F2937' }}>Professionals</p>
-                </div>
-              </div>
+              ))}
             </div>
           </div>
         </section>
 
         {/* CTA Section */}
-        <section className="text-white px-4" style={{ paddingTop: '36px', paddingBottom: '36px', backgroundColor: 'rgb(18, 79, 198)' }}>
-          <div className="max-w-7xl mx-auto text-center">
-            <h2 className="text-3xl md:text-4xl font-medium mb-6" style={{ fontFamily: '"Manrope", sans-serif' }}>
-              Ready to Work With Us?
-            </h2>
-            <p className="text-lg mb-8 max-w-2xl mx-auto font-geist">
-              Join the trusted organizations that rely on Omkar Electricals for their electrical infrastructure needs.
-            </p>
-            <a
-              href="/contact"
-              className="inline-block bg-white text-accent px-8 py-3 rounded font-medium hover:bg-gray-100 transition font-geist"
-            >
-              Get in Touch
-            </a>
+        <section className="service-emergency-band px-5 py-12 text-white md:px-10 md:py-14">
+          <div className="mx-auto flex max-w-7xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div>
+              <h2 className="text-2xl font-semibold md:text-3xl">Ready to work with us?</h2>
+              <p className="mt-3 max-w-3xl leading-7 text-white/85">Talk to our team about dependable electrical solutions for your next project.</p>
+            </div>
+            <Link href="/contact" className="service-green-button w-fit !text-base !font-medium">Get in touch</Link>
           </div>
         </section>
       </main>
