@@ -3,7 +3,7 @@ import Link from 'next/link'
 export function Footer() {
   return (
     <footer className="corporate-footer">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_1fr_0.8fr] md:px-8">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 py-12 sm:grid-cols-2 md:px-8 lg:grid-cols-[1.4fr_1fr_1fr_1fr_auto]">
         <div>
           <Link href="/" className="footer-brand !font-medium">Omkar Electricals</Link>
           <p className="mt-5 max-w-xs text-sm leading-6 text-slate-300">
@@ -19,7 +19,10 @@ export function Footer() {
             <li><Link href="/services/industrial-electrical-work">Industrial</Link></li>
             <li><Link href="/area-of-work">Area of work</Link></li>
           </ul>
-          <h2 className="footer-heading mt-8">Our story</h2>
+        </div>
+
+        <div>
+          <h2 className="footer-heading">Our story</h2>
           <ul className="footer-link-list">
             <li><Link href="/about">About us</Link></li>
             <li><Link href="/team">Our team</Link></li>
@@ -36,7 +39,7 @@ export function Footer() {
           </ul>
         </div>
 
-        <div>
+        <div className="lg:justify-self-end">
           <h2 className="footer-heading">Contact</h2>
           <ul className="footer-link-list">
             <li><a href="https://wa.me/919209254245">WhatsApp our team</a></li>
