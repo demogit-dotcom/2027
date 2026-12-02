@@ -174,9 +174,6 @@
   .font-quicksand {
     font-family: var(--font-quicksand);
   }
-  .font-roboto {
-    font-family: var(--font-roboto);
-  }
 }
 
 :root {
