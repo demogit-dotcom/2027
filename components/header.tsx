@@ -63,7 +63,7 @@ export function Header() {
             </Link>
           ))}
           <Link href="/contact" className="corporate-button corporate-button-green !px-[10px] !py-3 !text-base !font-normal !normal-case">
-            Contact us today
+            Contact us
           </Link>
         </div>
 

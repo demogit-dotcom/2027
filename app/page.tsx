@@ -40,7 +40,7 @@ export default function Home() {
               </p>
             </div>
             <div className="flex flex-wrap gap-4">
-              <Link href="/about" className="corporate-button corporate-button-green min-w-40 !font-medium !text-center">About us</Link>
+              <Link href="/about" className="corporate-button corporate-button-green min-w-40 !font-medium !text-center !text-base !normal-case !px-0">About Us</Link>
             </div>
           </div>
         </section>
@@ -61,8 +61,8 @@ export default function Home() {
               <article key={service.title} className="overflow-hidden rounded-xl bg-white shadow-sm">
                 <img src={service.image} alt="" className="aspect-[1.28] w-full object-cover" />
                 <div className="p-6">
-                  <h3 className="text-xl font-semibold leading-7 text-slate-950">{service.title}</h3>
-                  <p className="mt-4 text-base leading-7 text-slate-600">{service.description}</p>
+                  <h3 className={`text-xl !font-medium leading-7 text-slate-950 ${service.title === 'Inspection & Compliance' ? 'text-left' : ''}`}>{service.title}</h3>
+                  <p className={`mt-4 text-base leading-7 text-slate-600 ${service.title === 'Inspection & Compliance' ? 'text-left' : ''}`}>{service.description}</p>
                 </div>
               </article>
             ))}
@@ -72,7 +72,7 @@ export default function Home() {
         <section className="bg-[#333741] px-5 py-16 text-white md:px-10 md:py-20">
           <div className="mx-auto flex max-w-7xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
             <h2 className="max-w-3xl text-3xl !font-semibold leading-tight md:text-4xl">No job is too big or small when Omkar Electricals comes to call.</h2>
-            <Link href="/contact" className="corporate-button corporate-button-green w-fit font-medium text-center capitalize">Talk to our team</Link>
+            <Link href="/contact" className="corporate-button corporate-button-green w-fit !text-base !font-medium text-center !capitalize">Talk to our team</Link>
           </div>
         </section>
 
