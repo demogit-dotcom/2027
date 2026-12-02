@@ -40,10 +40,7 @@ export default function Home() {
               </p>
             </div>
             <div className="flex flex-wrap gap-4">
-              <Link href="/contact" className="corporate-button corporate-button-green min-w-40 !font-medium !text-center">Request a quote</Link>
-              <a href="tel:+917721027474" className="corporate-button corporate-button-green min-w-40 !font-medium !text-center">Tap to call</a>
-              <Link href="/services" className="corporate-button corporate-button-green min-w-40 !font-medium !text-center">Our services</Link>
-              <Link href="/area-of-work" className="corporate-button corporate-button-green min-w-40 !font-medium !text-center">Areas we serve</Link>
+              <Link href="/about" className="corporate-button corporate-button-green min-w-40 !font-medium !text-center">About us</Link>
             </div>
           </div>
         </section>
