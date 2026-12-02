@@ -20,7 +20,7 @@ export function Header() {
     <header className="corporate-header relative z-30">
       <nav className="mx-auto flex min-h-[78px] max-w-7xl items-center justify-between gap-6 px-5 py-3 md:px-8" aria-label="Main navigation">
         <Link href="/" className="relative z-10 flex shrink-0 items-baseline gap-2" aria-label="Omkar Electricals home">
-          <span className="wordmark-main">omkar</span>
+          <span className="wordmark-main">Omkar</span>
           <span className="wordmark-accent">Electricals</span>
         </Link>
 

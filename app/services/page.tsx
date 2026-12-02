@@ -19,16 +19,16 @@ export default function Services() {
         <section className="service-detail-hero" style={{ backgroundImage: 'linear-gradient(90deg, rgb(18 19 35 / 78%), rgb(18 19 35 / 36%)), url("/contractor-working.jpeg")' }}>
           <div className="mx-auto flex min-h-[310px] max-w-7xl flex-col items-start justify-center px-5 py-14 text-white md:px-10">
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-white/80">Omkar Electricals · Maharashtra</p>
-            <h1 className="max-w-4xl text-3xl font-semibold leading-tight md:text-5xl">Electrical services built around your needs</h1>
-            <p className="mt-4 max-w-3xl text-base leading-7 text-white/90 md:text-lg">Reliable electrical contracting for homes, businesses, industrial facilities and infrastructure projects.</p>
-            <Link href="/contact" className="service-green-button mt-6">Get in touch</Link>
+            <h1 className="max-w-4xl text-3xl font-semibold leading-tight md:text-[44px]">Electrical services built around your needs</h1>
+            <p className="mt-4 max-w-3xl text-left text-base leading-7 text-white/90 md:text-lg">Reliable electrical contracting for homes, businesses, industrial facilities and infrastructure projects.</p>
+            <Link href="/contact" className="service-green-button mt-6 !text-base !font-medium">Get in touch</Link>
           </div>
         </section>
 
         <section className="mx-auto max-w-7xl px-5 py-14 md:px-10 md:py-20">
           <div className="grid gap-8 md:grid-cols-[0.8fr_1.2fr] md:gap-12">
             <h2 className="max-w-sm text-xl font-semibold leading-7 text-[#76aa3d]">Electrical expertise from first call to completion</h2>
-            <p className="text-[15px] leading-6 text-slate-600 md:text-base">Choose from our core electrical services below. Each project is supported by qualified contractors, careful planning and a strong commitment to safe, dependable workmanship.</p>
+            <p className="text-left text-[15px] leading-6 text-slate-600 md:text-base">Choose from our core electrical services below. Each project is supported by qualified contractors, careful planning and a strong commitment to safe, dependable workmanship.</p>
           </div>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => (
@@ -50,7 +50,7 @@ export default function Services() {
               <h2 className="text-2xl font-semibold md:text-3xl">Ready to discuss your project?</h2>
               <p className="mt-3 max-w-3xl text-white/85">Get practical advice and a tailored quote from our electrical team.</p>
             </div>
-            <Link href="/contact" className="service-green-button w-fit">Request a quote</Link>
+            <Link href="/contact" className="service-green-button w-fit !text-base !font-medium">Request a quote</Link>
           </div>
         </section>
       </main>
