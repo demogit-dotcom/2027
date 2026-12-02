@@ -50,7 +50,9 @@ export default function RootLayout({
   return (
     <html lang="en" className={`bg-background ${fontClassName} light`} style={{ colorScheme: 'light' }}>
       <body className="antialiased">
-        {children}
+        <div className="mx-auto w-full max-w-7xl">
+          {children}
+        </div>
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
