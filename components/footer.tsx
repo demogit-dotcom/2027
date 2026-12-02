@@ -3,7 +3,7 @@ import Link from 'next/link'
 export function Footer() {
   return (
     <footer className="corporate-footer">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_1fr_0.8fr] lg:px-8">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_1fr_0.8fr] md:px-8">
         <div>
           <Link href="/" className="footer-brand !font-medium">Omkar Electricals</Link>
           <p className="mt-5 max-w-xs text-sm leading-6 text-slate-300">
@@ -48,7 +48,7 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto flex max-w-7xl flex-col gap-4 border-t border-white/10 px-5 py-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+      <div className="mx-auto flex max-w-7xl flex-col gap-4 border-t border-white/10 px-5 py-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between md:px-8">
         <span>© Omkar Electricals {new Date().getFullYear()} · Government Licensed Electrical Contractor</span>
         <Link href="/contact" className="footer-bottom-link">Contact and project enquiries</Link>
       </div>
