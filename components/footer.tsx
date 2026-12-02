@@ -51,7 +51,7 @@ export function Footer() {
 
       <div className="mx-auto flex max-w-7xl flex-col gap-4 border-t border-white/10 px-5 py-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between md:px-8">
         <span>© Omkar Electricals {new Date().getFullYear()} · Government Licensed Electrical Contractor</span>
-        <a href="tel:+919607767057" className="footer-bottom-link underline underline-offset-2">Website developed | Viren Panchal</a>
+        <a href="tel:+919607767057" className="footer-bottom-link">Website Developed • Viren Panchal</a>
       </div>
     </footer>
   )
