@@ -71,6 +71,37 @@ export default function About() {
           </div>
         </section>
 
+        <section className="bg-white px-5 pb-12 md:px-10 md:pb-16" aria-label="Our vision and mission">
+          <div className="mx-auto grid max-w-7xl md:grid-cols-2">
+            <article className="flex flex-col gap-6 border-b border-slate-200 pb-10 md:border-b-0 md:border-r md:pb-0 md:pr-12">
+              <h2 className="section-title-green text-2xl !font-semibold md:text-3xl">Our Vision</h2>
+              <div className="flex h-64 items-center justify-center">
+                <img
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-nwjOsAhMt34Qfe9RC6Qp0RQnJU5if5.png"
+                  alt="A person planning with notes and gears"
+                  className="h-full max-w-full object-contain"
+                />
+              </div>
+              <p className="text-base leading-7 text-slate-600">
+                To be the most respected sustainable design consultancy company for our clients and employees that embark on an everlasting legacy through sustainable design solutions and implementations.
+              </p>
+            </article>
+            <article className="flex flex-col gap-6 pt-10 md:pl-12 md:pt-0">
+              <h2 className="section-title-green text-2xl !font-semibold md:text-3xl">Our Mission</h2>
+              <div className="flex h-64 items-center justify-center">
+                <img
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-KHXpEudikBCHW7GwC6kgYHSvU4EZSR.png"
+                  alt="Mission illustration with gears, charts and a target"
+                  className="h-full max-w-full object-contain"
+                />
+              </div>
+              <p className="text-base leading-7 text-slate-600">
+                Our consultancy serves clients with high standards of honesty, integrity, competence and objectivity. We work with the end in mind and strong ethics. We discourage any commissions, remuneration, or other benefits from any third party in connection with the recommendations to our clients. Respecting the individual&apos;s space and responsibility for balancing personal and professional life.
+              </p>
+            </article>
+          </div>
+        </section>
+
         <section className="bg-[#f8f8f8] px-5 py-8 md:px-8 md:py-12">
           <div className="mx-auto grid max-w-7xl grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
             {highlights.map((item) => (
