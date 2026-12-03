@@ -82,7 +82,7 @@ export default function About() {
                   className="h-full max-w-full object-contain"
                 />
               </div>
-              <p className="text-justify text-sm leading-[1.5] text-slate-600">
+              <p className="text-justify text-base leading-[1.5] text-slate-600">
                 To be the most respected sustainable design consultancy company for our clients and employees that embark on an everlasting legacy through sustainable design solutions and implementations.
               </p>
             </article>
@@ -95,7 +95,7 @@ export default function About() {
                   className="h-full max-w-full object-contain"
                 />
               </div>
-              <p className="text-justify text-sm leading-[1.5] text-slate-600">
+              <p className="text-justify text-base leading-[1.5] text-slate-600">
                 Our consultancy serves clients with high standards of honesty, integrity, competence and objectivity. We work with the end in mind and strong ethics. We discourage any commissions, remuneration, or other benefits from any third party in connection with the recommendations to our clients. Respecting the individual&apos;s space and responsibility for balancing personal and professional life.
               </p>
             </article>
@@ -113,7 +113,7 @@ export default function About() {
             </div>
             <div>
               <h2 id="values-heading" className="section-title-green text-left text-2xl !font-semibold md:text-3xl">Values</h2>
-              <ul className="mt-6 list-disc pl-5 text-sm leading-[1.5] text-slate-600 marker:text-[#8bc34a]">
+              <ul className="mt-6 list-disc pl-5 text-base leading-[1.5] text-slate-600 marker:text-[#8bc34a]">
                 <li className="pl-1">Have business dealings conducted with the highest standards of honesty, integrity, competence, and objectivity.</li>
                 <li className="mt-4 pl-1">Have high business ethics and discourage any commissions, remuneration, or other benefits from any third party in connection with the recommendations to our client.</li>
                 <li className="mt-4 pl-1">Respect the individual&apos;s responsibility for balancing personal and professional life.</li>
