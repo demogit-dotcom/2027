@@ -51,13 +51,13 @@ export default function About() {
     <>
       <Header />
       <main>
-        <section className="hero-image-waiting min-h-[570px] md:min-h-[720px]">
-          <div className="mx-auto flex min-h-[570px] max-w-7xl flex-col items-start px-5 pb-20 pt-20 text-white md:min-h-[720px] md:px-12 md:pb-0 md:pt-[70px]">
+        <section className="hero-image-waiting">
+          <div className="mx-auto flex max-w-7xl flex-col items-start px-5 py-16 text-white md:px-12 md:py-20">
             <h1 className="max-w-3xl text-4xl !font-medium leading-tight capitalize md:text-[44px]">What we are</h1>
             <p className="mt-6 max-w-5xl text-justify text-base leading-[1.5] text-white/90 md:text-lg">
               Omkar Electricals is a Government-Licensed Electrical Contractor providing reliable and professional electrical solutions across Maharashtra. With over two decades of experience, we specialize in electrical installation, wiring, cable laying, maintenance, testing, commissioning, and turnkey electrical projects for residential, commercial, industrial, institutional, and government sectors. Our experienced team combines technical expertise, quality workmanship, and safety-focused practices to deliver dependable solutions tailored to every project&apos;s requirements.
             </p>
-            <Link href="/team" className="corporate-button corporate-button-green mt-16 min-w-52 text-center !font-medium !text-base !capitalize md:mt-28">Meet Our Team</Link>
+            <Link href="/team" className="corporate-button corporate-button-green mt-8 min-w-52 text-center !font-medium !text-base !capitalize">Meet Our Team</Link>
           </div>
         </section>
 
