@@ -51,23 +51,76 @@ export default function About() {
     <>
       <Header />
       <main>
-        <section className="hero-image-waiting min-h-[570px] md:min-h-[720px]">
-          <div className="mx-auto flex min-h-[570px] max-w-7xl flex-col items-start px-5 pb-20 pt-20 text-white md:min-h-[720px] md:px-12 md:pb-0 md:pt-[70px]">
+        <section className="hero-image-waiting">
+          <div className="mx-auto flex max-w-7xl flex-col items-start px-5 py-16 text-white md:px-12 md:py-20">
             <h1 className="max-w-3xl text-4xl !font-medium leading-tight capitalize md:text-[44px]">What we are</h1>
             <p className="mt-6 max-w-5xl text-justify text-base leading-[1.5] text-white/90 md:text-lg">
               Omkar Electricals is a Government-Licensed Electrical Contractor providing reliable and professional electrical solutions across Maharashtra. With over two decades of experience, we specialize in electrical installation, wiring, cable laying, maintenance, testing, commissioning, and turnkey electrical projects for residential, commercial, industrial, institutional, and government sectors. Our experienced team combines technical expertise, quality workmanship, and safety-focused practices to deliver dependable solutions tailored to every project&apos;s requirements.
             </p>
-            <Link href="/team" className="corporate-button corporate-button-green mt-16 min-w-52 text-center !font-medium !text-base !capitalize md:mt-28">Meet Our Team</Link>
+            <Link href="/team" className="corporate-button corporate-button-green mt-8 min-w-52 text-center !font-medium !text-base !capitalize">Meet Our Team</Link>
           </div>
         </section>
 
         <section className="bg-white px-5 py-12 md:px-10 md:py-16">
           <div className="mx-auto max-w-7xl">
             <h2 className="section-title-green text-2xl !font-semibold md:text-3xl">A trusted electrical partner since 2001</h2>
-            <p className="mt-5 max-w-6xl text-justify text-sm leading-[1.7] text-slate-600 md:text-base">
+            <p className="mt-5 max-w-6xl text-justify text-sm leading-[1.5] text-slate-600 md:text-base">
               Founded by Anil Ambekar, Omkar Electricals is a government-licensed electrical contracting company serving clients across Maharashtra. Our experienced workforce delivers residential, commercial, industrial, institutional and government electrical projects with care and consistency.
               <strong className="text-slate-900"> We put our clients first and provide dependable advice at every stage.</strong>
             </p>
+          </div>
+        </section>
+
+        <section className="bg-white px-5 pb-12 md:px-10 md:pb-16" aria-label="Our vision and mission">
+          <div className="mx-auto grid max-w-7xl md:grid-cols-2">
+            <article className="flex flex-col gap-6 border-b border-slate-200 pb-10 md:border-b-0 md:border-r md:pb-0 md:pr-12">
+              <h2 className="section-title-green text-left text-2xl !font-semibold md:text-3xl">Our Vision</h2>
+              <div className="flex h-64 items-center justify-center">
+                <img
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-nwjOsAhMt34Qfe9RC6Qp0RQnJU5if5.png"
+                  alt="A person planning with notes and gears"
+                  className="h-full max-w-full object-contain"
+                />
+              </div>
+              <p className="text-left text-base leading-[1.5] text-slate-600 md:text-justify">
+                To be the most respected sustainable design consultancy company for our clients and employees that embark on an everlasting legacy through sustainable design solutions and implementations.
+              </p>
+            </article>
+            <article className="flex flex-col gap-6 pt-10 md:pl-12 md:pt-0">
+              <h2 className="section-title-green text-left text-2xl !font-semibold md:text-3xl">Our Mission</h2>
+              <div className="flex h-64 items-center justify-center">
+                <img
+                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-KHXpEudikBCHW7GwC6kgYHSvU4EZSR.png"
+                  alt="Mission illustration with gears, charts and a target"
+                  className="h-full max-w-full object-contain"
+                />
+              </div>
+              <p className="text-left text-base leading-[1.5] text-slate-600 md:text-justify">
+                Our consultancy serves clients with high standards of honesty, integrity, competence and objectivity. We work with the end in mind and strong ethics. We discourage any commissions, remuneration, or other benefits from any third party in connection with the recommendations to our clients. Respecting the individual&apos;s space and responsibility for balancing personal and professional life.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section className="bg-white px-5 pb-12 md:px-10 md:pb-16" aria-labelledby="values-heading">
+          <div className="mx-auto grid max-w-7xl gap-8 border-t border-slate-200 pt-12 md:grid-cols-2 md:items-center md:gap-12 md:pt-16">
+            <div className="flex items-center justify-center">
+              <img
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-BnfIOl2v6Ha08bYcbFJY9LardkEbcJ.png"
+                alt="Two people shaking hands against a yellow circle"
+                className="h-auto w-full max-w-lg object-contain"
+              />
+            </div>
+            <div>
+              <h2 id="values-heading" className="section-title-green text-left text-2xl !font-semibold md:text-3xl">Values</h2>
+              <ul className="mt-6 list-disc pl-5 text-base leading-[1.5] text-slate-600 marker:text-[#8bc34a]">
+                <li className="pl-1">Have business dealings conducted with the highest standards of honesty, integrity, competence, and objectivity.</li>
+                <li className="mt-4 pl-1">Have high business ethics and discourage any commissions, remuneration, or other benefits from any third party in connection with the recommendations to our client.</li>
+                <li className="mt-4 pl-1">Respect the individual&apos;s responsibility for balancing personal and professional life.</li>
+                <li className="mt-4 pl-1">Commit to personal growth within a stable, rewarding &amp; friendly working environment.</li>
+                <li className="mt-4 pl-1">Seek opportunities to work for worthy causes within our communities.</li>
+              </ul>
+            </div>
           </div>
         </section>
 
