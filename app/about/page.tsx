@@ -64,7 +64,7 @@ export default function About() {
         <section className="bg-white px-5 py-12 md:px-10 md:py-16">
           <div className="mx-auto max-w-7xl">
             <h2 className="section-title-green text-2xl !font-semibold md:text-3xl">A trusted electrical partner since 2001</h2>
-            <p className="mt-5 max-w-6xl text-justify text-sm leading-[1.7] text-slate-600 md:text-base">
+            <p className="mt-5 max-w-6xl text-justify text-sm leading-[1.5] text-slate-600 md:text-base">
               Founded by Anil Ambekar, Omkar Electricals is a government-licensed electrical contracting company serving clients across Maharashtra. Our experienced workforce delivers residential, commercial, industrial, institutional and government electrical projects with care and consistency.
               <strong className="text-slate-900"> We put our clients first and provide dependable advice at every stage.</strong>
             </p>
@@ -74,7 +74,7 @@ export default function About() {
         <section className="bg-white px-5 pb-12 md:px-10 md:pb-16" aria-label="Our vision and mission">
           <div className="mx-auto grid max-w-7xl md:grid-cols-2">
             <article className="flex flex-col gap-6 border-b border-slate-200 pb-10 md:border-b-0 md:border-r md:pb-0 md:pr-12">
-              <h2 className="section-title-green text-2xl !font-semibold md:text-3xl">Our Vision</h2>
+              <h2 className="section-title-green text-left text-2xl !font-semibold md:text-3xl">Our Vision</h2>
               <div className="flex h-64 items-center justify-center">
                 <img
                   src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-nwjOsAhMt34Qfe9RC6Qp0RQnJU5if5.png"
@@ -82,12 +82,12 @@ export default function About() {
                   className="h-full max-w-full object-contain"
                 />
               </div>
-              <p className="text-base leading-7 text-slate-600">
+              <p className="text-justify text-sm leading-[1.5] text-slate-600">
                 To be the most respected sustainable design consultancy company for our clients and employees that embark on an everlasting legacy through sustainable design solutions and implementations.
               </p>
             </article>
             <article className="flex flex-col gap-6 pt-10 md:pl-12 md:pt-0">
-              <h2 className="section-title-green text-2xl !font-semibold md:text-3xl">Our Mission</h2>
+              <h2 className="section-title-green text-left text-2xl !font-semibold md:text-3xl">Our Mission</h2>
               <div className="flex h-64 items-center justify-center">
                 <img
                   src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-KHXpEudikBCHW7GwC6kgYHSvU4EZSR.png"
@@ -95,7 +95,7 @@ export default function About() {
                   className="h-full max-w-full object-contain"
                 />
               </div>
-              <p className="text-base leading-7 text-slate-600">
+              <p className="text-justify text-sm leading-[1.5] text-slate-600">
                 Our consultancy serves clients with high standards of honesty, integrity, competence and objectivity. We work with the end in mind and strong ethics. We discourage any commissions, remuneration, or other benefits from any third party in connection with the recommendations to our clients. Respecting the individual&apos;s space and responsibility for balancing personal and professional life.
               </p>
             </article>
@@ -112,8 +112,8 @@ export default function About() {
               />
             </div>
             <div>
-              <h2 id="values-heading" className="section-title-green text-2xl !font-semibold md:text-3xl">Values</h2>
-              <ul className="mt-6 list-disc pl-5 text-base leading-7 text-slate-600 marker:text-[#8bc34a]">
+              <h2 id="values-heading" className="section-title-green text-left text-2xl !font-semibold md:text-3xl">Values</h2>
+              <ul className="mt-6 list-disc pl-5 text-sm leading-[1.5] text-slate-600 marker:text-[#8bc34a]">
                 <li className="pl-1">Have business dealings conducted with the highest standards of honesty, integrity, competence, and objectivity.</li>
                 <li className="mt-4 pl-1">Have high business ethics and discourage any commissions, remuneration, or other benefits from any third party in connection with the recommendations to our client.</li>
                 <li className="mt-4 pl-1">Respect the individual&apos;s responsibility for balancing personal and professional life.</li>
