@@ -102,6 +102,28 @@ export default function About() {
           </div>
         </section>
 
+        <section className="bg-white px-5 pb-12 md:px-10 md:pb-16" aria-labelledby="values-heading">
+          <div className="mx-auto grid max-w-7xl gap-8 border-t border-slate-200 pt-12 md:grid-cols-2 md:items-center md:gap-12 md:pt-16">
+            <div className="flex items-center justify-center">
+              <img
+                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-BnfIOl2v6Ha08bYcbFJY9LardkEbcJ.png"
+                alt="Two people shaking hands against a yellow circle"
+                className="h-auto w-full max-w-lg object-contain"
+              />
+            </div>
+            <div>
+              <h2 id="values-heading" className="section-title-green text-2xl !font-semibold md:text-3xl">Values</h2>
+              <ul className="mt-6 list-disc pl-5 text-base leading-7 text-slate-600 marker:text-[#8bc34a]">
+                <li className="pl-1">Have business dealings conducted with the highest standards of honesty, integrity, competence, and objectivity.</li>
+                <li className="mt-4 pl-1">Have high business ethics and discourage any commissions, remuneration, or other benefits from any third party in connection with the recommendations to our client.</li>
+                <li className="mt-4 pl-1">Respect the individual&apos;s responsibility for balancing personal and professional life.</li>
+                <li className="mt-4 pl-1">Commit to personal growth within a stable, rewarding &amp; friendly working environment.</li>
+                <li className="mt-4 pl-1">Seek opportunities to work for worthy causes within our communities.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
         <section className="bg-[#f8f8f8] px-5 py-8 md:px-8 md:py-12">
           <div className="mx-auto grid max-w-7xl grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
             {highlights.map((item) => (
