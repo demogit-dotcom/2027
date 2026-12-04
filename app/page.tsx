@@ -25,8 +25,8 @@ export default function Home() {
     <>
       <Header />
       <main>
-        <section className="min-h-[650px] bg-white text-white md:min-h-[750px]">
-          <div className="mx-auto flex min-h-[650px] max-w-7xl flex-col justify-start gap-8 bg-white px-5 pb-12 pt-20 text-white md:min-h-[750px] md:gap-12 md:px-12 md:pb-0 md:pt-[50px]">
+        <section className="bg-white text-white">
+          <div className="mx-auto flex max-w-7xl flex-col justify-start gap-8 bg-white px-5 pb-12 pt-20 text-white md:gap-12 md:px-12 md:pb-16 md:pt-[50px]">
             <div className="max-w-5xl">
               <p className="mb-5 text-sm font-semibold tracking-wide text-slate-700 md:text-base">Trusted Since 2001</p>
               <h1 className="max-w-4xl text-4xl !font-semibold leading-[1.08] tracking-tight text-slate-950 md:text-6xl">
@@ -45,7 +45,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="bg-white px-5 py-16 md:px-10 md:pt-0 md:pb-24">
+        <section className="bg-white px-5 pb-16 md:px-10 md:pb-24">
           <div className="mx-auto max-w-7xl">
             <h2 className="section-title-green text-2xl !font-semibold md:!text-4xl">A trusted local electrical team</h2>
             <p className="mt-5 max-w-5xl text-justify text-[15px] leading-[1.5] text-slate-600 md:text-base">
